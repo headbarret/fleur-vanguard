@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/fleur-vanguard/static/css/main.58af86d2.css",
+    "main.js": "/fleur-vanguard/static/js/main.1e0f4979.js",
+    "index.html": "/fleur-vanguard/index.html",
+    "main.58af86d2.css.map": "/fleur-vanguard/static/css/main.58af86d2.css.map",
+    "main.1e0f4979.js.map": "/fleur-vanguard/static/js/main.1e0f4979.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.58af86d2.css",
+    "static/js/main.1e0f4979.js"
+  ]
+}
